@@ -1,0 +1,11 @@
+Cybersecurity Journey
+
+Day 16
+
+Learning:
+- Linux
+- Networking
+- Nmap
+- Wireshark
+- Burp Suite
+- Python
